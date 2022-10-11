@@ -1,4 +1,4 @@
-El sudoku es un juego clásico unipersonal. 
+El primer paso no es programar, si no analizar el juego. Entender las partes que lo componen como son las reglas, el tablero, el reto del usuario. 
 
 ¿Cuando se gana?
 Cuando completo el tablero completamente sin tener repetidos en filas, columnas y secciones. 
